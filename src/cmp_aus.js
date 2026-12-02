@@ -1,7 +1,5 @@
 const { synthetics } = require('@aws/synthetics-playwright');
-const {
-	checkTopAdHasLoaded,
-} = require('./utils/adverts');
+const { checkTopAdHasLoaded } = require('./utils/adverts');
 const {
 	checkCMPIsOnPage,
 	checkCMPIsNotVisible,
@@ -31,11 +29,6 @@ const { secondsInMillis } = require('./utils/time');
 const testPage = async function () {
 	const url = process.env.url;
 	const pageType = process.env.pageType;
-	const pageskinUrl = process.env.pageskinUrl;
-
-	if (!pageskinUrl) {
-		throw new Error('Missing required env var: pageskinUrl');
-	}
 
 	log(`Start checking page: ${url}`);
 	const browser = await synthetics.launch();
@@ -131,15 +124,20 @@ const testPage = async function () {
 		},
 	);
 
-	await synthetics.executeStep('STEP 9 - Pageskin', async function () {
-		await loadPage(page, pageskinUrl);
-		await checkTopAdHasLoaded(page, pageType);
-		await checkPageskinHasLoaded(page);
-		await checkPageskinBackgroundImageHasLoaded(page);
-		await checkPageskinWidthIsConstrained(page);
-		await checkPageskinCollapsesFrontsSlots(page);
-		await page.screenshot({ path: `/tmp/step9-pageskin-${pageType}.png` });
-	});
+	if (pageType === 'front') {
+		await synthetics.executeStep('STEP 9 - Pageskin', async function () {
+			const { origin, pathname } = new URL(url);
+			const pageskinUrl = `${origin}${pathname}?${new URLSearchParams({ adtest: 'puppies-pageskin' })}`;
+
+			await loadPage(page, pageskinUrl);
+			await checkTopAdHasLoaded(page, pageType);
+			await checkPageskinHasLoaded(page);
+			await checkPageskinBackgroundImageHasLoaded(page);
+			await checkPageskinWidthIsConstrained(page);
+			await checkPageskinCollapsesFrontsSlots(page);
+			await page.screenshot({ path: `/tmp/step9-pageskin-${pageType}.png` });
+		});
+	}
 };
 
 exports.handler = async () => {

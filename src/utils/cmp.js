@@ -17,7 +17,10 @@ const findCmpFrame = (page) => {
  * Waits for localstorage item to be updated following CMP interaction.
  * If the page is reloaded before localStorage is updated, the CMP may show again.
  */
-const waitForConsentDataUpdateInLocalStorage = async (page, consentValueObject) => {
+const waitForConsentDataUpdateInLocalStorage = async (
+	page,
+	consentValueObject,
+) => {
 	await page.waitForFunction(
 		(consentValueObject) => {
 			// eslint-disable-next-line no-undef -- window object exists in the browser only
