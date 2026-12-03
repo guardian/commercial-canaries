@@ -12,7 +12,7 @@ const riffRaffProjectName = 'frontend::commercial-canaries';
 
 const canaryApps = stages
 	.map((stage) =>
-		regions.map(({ locationAbbr, region, frontUrl, articleUrl }) => ({
+		regions.map(({ locationAbbr, region, articlePath, frontPath }) => ({
 			app: new CommercialCanaries(
 				cdkApp,
 				`CommercialCanaries-${locationAbbr}-${stage}-front`,
@@ -21,8 +21,8 @@ const canaryApps = stages
 					stage,
 					env: { region },
 					cloudFormationStackName,
-					frontUrl,
-					articleUrl,
+					articlePath,
+					frontPath,
 					riffRaffProjectName,
 				},
 			),

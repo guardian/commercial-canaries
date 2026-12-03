@@ -34,7 +34,15 @@ const testPage = async function () {
 	const url = process.env.url;
 	const pageType = process.env.pageType;
 
+	if (!url) {
+		throw new Error('Missing required env var: url');
+	}
+	if (!pageType) {
+		throw new Error('Missing required env var: pageType');
+	}
+
 	log(`Start checking page: ${url}`);
+
 	const browser = await synthetics.launch();
 	// Open a completely fresh, clean context (session)
 	const browserContext = await browser.newContext();
