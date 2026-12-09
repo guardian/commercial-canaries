@@ -35,5 +35,5 @@
 		"typescript": "6.0.3"
 	},
 	"prettier": "@guardian/prettier",
-	"packageManager": "pnpm@11.29.0"
+	"packageManager": "pnpm@12.28.0"
 }
