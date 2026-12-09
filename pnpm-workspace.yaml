@@ -7,5 +7,5 @@ overrides:
   picomatch@<2.3.2: '>=2.3.2'
   picomatch@>=4.0.0 <4.0.4: '>=4.0.4'
 allowBuilds:
-  '@parcel/watcher': false
-  unrs-resolver: false
+  '@parcel/watcher': true
+  unrs-resolver: false # This postinstall is just a workaround for an npm issue so we don't need it https://github.com/unrs/unrs-resolver/pull/66
