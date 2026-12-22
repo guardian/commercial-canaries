@@ -18,7 +18,7 @@
 	},
 	"devDependencies": {
 		"@aws/synthetics-playwright": "^7.0.0",
-		"@guardian/cdk": "67.3.0",
+		"@guardian/cdk": "67.3.4",
 		"@guardian/eslint-config": "16.0.0",
 		"@guardian/prettier": "11.0.0",
 		"@guardian/tsconfig": "2.0.0",
