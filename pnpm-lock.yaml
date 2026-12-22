@@ -195,8 +195,8 @@ importers:
         specifier: ^7.0.0
         version: 7.0.0
       '@guardian/cdk':
-        specifier: 67.3.0
-        version: 67.3.0(aws-cdk-lib@2.278.0(constructs@10.8.1))(aws-cdk@2.1149.0)(constructs@10.8.1)
+        specifier: 67.3.4
+        version: 67.3.4(aws-cdk-lib@2.278.0(constructs@10.8.1))(aws-cdk@2.1149.0)(constructs@10.8.1)
       '@guardian/eslint-config':
         specifier: 16.0.0
         version: 16.0.0(@typescript-eslint/utils@8.59.3(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
@@ -586,8 +586,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@guardian/cdk@67.3.0':
-    resolution: {integrity: sha512-UZnhYB7RhMUJDWSzvSAVEwZauMRuvsmfqmTOphAIH2ee8LwKYK2FauczdHqhfV17hMYoQgPOfjRWxpRSlQ8vlw==}
+  '@guardian/cdk@67.3.4':
+    resolution: {integrity: sha512-L+svOXj3NeiscpM0RmNki5WQ+10QpbBUgDMXShJxDk9M/bqCrHyqoNS3qT6Jz4wHjiGWque4SUW5L+DweeRjUQ==}
     hasBin: true
     peerDependencies:
       aws-cdk: ^2.1135.0
@@ -3535,7 +3535,7 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@guardian/cdk@67.3.0(aws-cdk-lib@2.278.0(constructs@10.8.1))(aws-cdk@2.1149.0)(constructs@10.8.1)':
+  '@guardian/cdk@67.3.4(aws-cdk-lib@2.278.0(constructs@10.8.1))(aws-cdk@2.1149.0)(constructs@10.8.1)':
     dependencies:
       '@aws-sdk/client-ec2': 3.1185.0
       '@aws-sdk/client-ssm': 3.1185.0
