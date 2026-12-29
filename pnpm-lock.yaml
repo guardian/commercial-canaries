@@ -195,8 +195,8 @@ importers:
         specifier: ^7.0.0
         version: 7.0.0
       '@guardian/cdk':
-        specifier: 67.3.0
-        version: 67.3.0(aws-cdk-lib@2.278.0(constructs@10.8.1))(aws-cdk@2.1149.0)(constructs@10.8.1)
+        specifier: 67.3.5
+        version: 67.3.5(aws-cdk-lib@2.279.0(constructs@10.8.1))(aws-cdk@2.1150.0)(constructs@10.8.1)
       '@guardian/eslint-config':
         specifier: 16.0.0
         version: 16.0.0(@typescript-eslint/utils@8.59.3(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@9.39.5(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
@@ -213,11 +213,11 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       aws-cdk:
-        specifier: 2.1149.0
-        version: 2.1149.0
+        specifier: 2.1150.0
+        version: 2.1150.0
       aws-cdk-lib:
-        specifier: 2.278.0
-        version: 2.278.0(constructs@10.8.1)
+        specifier: 2.279.0
+        version: 2.279.0(constructs@10.8.1)
       constructs:
         specifier: 10.8.1
         version: 10.8.1
@@ -242,8 +242,8 @@ importers:
 
 packages:
 
-  '@aws-cdk/asset-awscli-v1@2.2.297':
-    resolution: {integrity: sha512-8Fqkqn0ddOQoZHg3nTzwJ+ZZn9sogXy6G9JQO8lH3nbU8ZNSPXwfL+1yXFjwnchuL8AOfU5qrWaLl4JYcN40ZA==}
+  '@aws-cdk/asset-awscli-v1@2.2.298':
+    resolution: {integrity: sha512-RdZtjdGvEU2LXxjtXWKpWgaacFELzUzr/dLv+a7CdlfVqEtieDPDJi29XhxRlNkLk0pKt3N23dBFLE1ELZkbLA==}
 
   '@aws-cdk/asset-node-proxy-agent-v6@2.1.3':
     resolution: {integrity: sha512-98We1QWfin9vtuuQtNFhIIAEWb8CreyYTAP0Vn8HqSBoNiFJM9nZgifJeQawT9Wq0NX1HCNFlxCyTccIrK1PSA==}
@@ -586,8 +586,8 @@ packages:
     resolution: {integrity: sha512-43/qtrDUokr7LJqoF2c3+RInu/t4zfrpYdoSDfYyhg52rwLV6TnOvdG4fXm7IkSB3wErkcmJS9iEhjVtOSEjjA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@guardian/cdk@67.3.0':
-    resolution: {integrity: sha512-UZnhYB7RhMUJDWSzvSAVEwZauMRuvsmfqmTOphAIH2ee8LwKYK2FauczdHqhfV17hMYoQgPOfjRWxpRSlQ8vlw==}
+  '@guardian/cdk@67.3.5':
+    resolution: {integrity: sha512-SFRiKuj8AYK4h4GO6S0lc4g0olYmkhPF8lWBgxwacqKv1nooMr9sAs69PegkldcgH+1ypbMU52Z80mAgJ4P1xQ==}
     hasBin: true
     peerDependencies:
       aws-cdk: ^2.1135.0
@@ -1266,8 +1266,8 @@ packages:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
 
-  aws-cdk-lib@2.278.0:
-    resolution: {integrity: sha512-E5OfaAeWGpZk9TWUodhsNLLCPzM8ObydK5BewEgfOGwYt6UA+8po/+SyLLuFr4DoSjw17vMZg9eCNP6nlymNJg==}
+  aws-cdk-lib@2.279.0:
+    resolution: {integrity: sha512-beYzen9rzw7GAtLypYJAC3jEGlH9jLtI0bx/dHt2EP74nZhvd3dJGSsUGSfxYRPzMo1ZngxMQKQEd/7/opUDNg==}
     engines: {node: '>= 20.0.0'}
     peerDependencies:
       constructs: ^10.5.0
@@ -1285,9 +1285,9 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1149.0:
-    resolution: {integrity: sha512-Cj6iGj/lVCf8iSFNZeSjpTbh42yO1uINg9pSYcBJ3wfTwWRk0xQGu2YAi/iON+RWEWGJlJNT+TNewBx05Wd9Sw==}
-    engines: {node: '>= 18.0.0'}
+  aws-cdk@2.1150.0:
+    resolution: {integrity: sha512-As5zs8aeIaBmrX3vFroo1C+oKVAPL0fAmupF9A1uc3oBiRPArQbkdTEEnc6ojcpHx0f7J4U/xKO9nqgV1+l6fQ==}
+    engines: {node: '>= 22.0.0'}
     hasBin: true
 
   axe-core@4.13.0:
@@ -3049,7 +3049,7 @@ packages:
 
 snapshots:
 
-  '@aws-cdk/asset-awscli-v1@2.2.297': {}
+  '@aws-cdk/asset-awscli-v1@2.2.298': {}
 
   '@aws-cdk/asset-node-proxy-agent-v6@2.1.3': {}
 
@@ -3535,13 +3535,13 @@ snapshots:
       '@eslint/core': 0.17.0
       levn: 0.4.1
 
-  '@guardian/cdk@67.3.0(aws-cdk-lib@2.278.0(constructs@10.8.1))(aws-cdk@2.1149.0)(constructs@10.8.1)':
+  '@guardian/cdk@67.3.5(aws-cdk-lib@2.279.0(constructs@10.8.1))(aws-cdk@2.1150.0)(constructs@10.8.1)':
     dependencies:
       '@aws-sdk/client-ec2': 3.1185.0
       '@aws-sdk/client-ssm': 3.1185.0
       '@aws-sdk/credential-providers': 3.1185.0
-      aws-cdk: 2.1149.0
-      aws-cdk-lib: 2.278.0(constructs@10.8.1)
+      aws-cdk: 2.1150.0
+      aws-cdk-lib: 2.279.0(constructs@10.8.1)
       chalk: 4.1.2
       codemaker: 1.143.0
       constructs: 10.8.1
@@ -4322,14 +4322,14 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  aws-cdk-lib@2.278.0(constructs@10.8.1):
+  aws-cdk-lib@2.279.0(constructs@10.8.1):
     dependencies:
-      '@aws-cdk/asset-awscli-v1': 2.2.297
+      '@aws-cdk/asset-awscli-v1': 2.2.298
       '@aws-cdk/asset-node-proxy-agent-v6': 2.1.3
       '@aws-cdk/cloud-assembly-schema': 55.7.0
       constructs: 10.8.1
 
-  aws-cdk@2.1149.0: {}
+  aws-cdk@2.1150.0: {}
 
   axe-core@4.13.0: {}
 
